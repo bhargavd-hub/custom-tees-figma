@@ -8695,25 +8695,27 @@ export default function HomepageFinal() {
           <ButtonDialog />
         </div>
       </div>
-      <AnnouncementBar />
-      <Navigation />
-      <SubNavigation />
-      <Component />
-      <Component1 />
-      <WideCategories />
-      <Section />
-      <ProductListSlider />
-      <CoreServices />
-      <WideCategoriesInteractive />
-      <BrandsSection />
-      <Frame55 />
-      <TestimonialsSlider />
-      <FaQs />
-      <Background10 />
-      <div className="content-stretch flex flex-col gap-[40px] items-center pb-[32px] pt-[64px] px-[48px] relative shrink-0 w-[1440px] z-[1]" data-name="Footer">
-        <div aria-hidden="true" className="absolute border-[#e0e0e0] border-solid border-t inset-0 pointer-events-none" />
-        <Container205 />
-        <Container216 />
+      <div className="mx-auto w-full max-w-[1440px]"><AnnouncementBar /></div>
+      <div className="mx-auto w-full max-w-[1440px]"><Navigation /></div>
+      <div className="mx-auto w-full max-w-[1440px]"><SubNavigation /></div>
+      <div className="mx-auto w-full max-w-[1440px]"><Component /></div>
+      <div className="mx-auto w-full max-w-[1440px]"><Component1 /></div>
+      <div className="mx-auto w-full max-w-[1440px]"><WideCategories /></div>
+      <div className="mx-auto w-full max-w-[1440px]"><Section /></div>
+      <div className="mx-auto w-full max-w-[1440px]"><ProductListSlider /></div>
+      <div className="mx-auto w-full max-w-[1440px]"><CoreServices /></div>
+      <div className="mx-auto w-full max-w-[1440px]"><WideCategoriesInteractive /></div>
+      <div className="mx-auto w-full max-w-[1440px]"><BrandsSection /></div>
+      <div className="mx-auto w-full max-w-[1440px]"><Frame55 /></div>
+      <div className="mx-auto w-full max-w-[1440px]"><TestimonialsSlider /></div>
+      <div className="mx-auto w-full max-w-[1440px]"><FaQs /></div>
+      <div className="mx-auto w-full max-w-[1440px]"><Background10 /></div>
+      <div className="mx-auto w-full max-w-[1440px]">
+        <div className="content-stretch flex flex-col gap-[40px] items-center pb-[32px] pt-[64px] px-[48px] relative shrink-0 w-[1440px] z-[1]" data-name="Footer">
+          <div aria-hidden="true" className="absolute border-[#e0e0e0] border-solid border-t inset-0 pointer-events-none" />
+          <Container205 />
+          <Container216 />
+        </div>
       </div>
     </div>
   );

@@ -8096,12 +8096,12 @@ export default function ExploreAllProductsFullCatalogListing() {
           <ButtonDialog />
         </div>
       </div>
-      <div className="mx-auto w-full max-w-[1440px]"><AnnouncementBar /></div>
-      <div className="mx-auto w-full max-w-[1440px]"><Navigation /></div>
-      <div className="mx-auto w-full max-w-[1440px]"><SubNavigation /></div>
-      <div className="mx-auto w-full max-w-[1440px]"><Group3 /></div>
-      <div className="mx-auto w-full max-w-[1440px]"><ProductList /></div>
-      <div className="mx-auto w-full max-w-[1440px]">
+      <div className="mx-auto w-full max-w-[1440px] shrink-0"><AnnouncementBar /></div>
+      <div className="mx-auto w-full max-w-[1440px] shrink-0"><Navigation /></div>
+      <div className="mx-auto w-full max-w-[1440px] shrink-0"><SubNavigation /></div>
+      <div className="mx-auto w-full max-w-[1440px] shrink-0"><Group3 /></div>
+      <div className="mx-auto w-full max-w-[1440px] shrink-0"><ProductList /></div>
+      <div className="mx-auto w-full max-w-[1440px] shrink-0">
         <div className="content-stretch flex flex-col gap-[40px] items-center pb-[32px] pt-[64px] px-[48px] relative shrink-0 w-[1440px] z-[1]" data-name="Footer">
           <div aria-hidden="true" className="absolute border-[#e0e0e0] border-solid border-t inset-0 pointer-events-none" />
           <Container148 />

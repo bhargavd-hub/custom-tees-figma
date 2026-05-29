@@ -8695,22 +8695,22 @@ export default function HomepageFinal() {
           <ButtonDialog />
         </div>
       </div>
-      <div className="mx-auto w-full max-w-[1440px]"><AnnouncementBar /></div>
-      <div className="mx-auto w-full max-w-[1440px]"><Navigation /></div>
-      <div className="mx-auto w-full max-w-[1440px]"><SubNavigation /></div>
-      <div className="mx-auto w-full max-w-[1440px]"><Component /></div>
-      <div className="mx-auto w-full max-w-[1440px]"><Component1 /></div>
-      <div className="mx-auto w-full max-w-[1440px]"><WideCategories /></div>
-      <div className="mx-auto w-full max-w-[1440px]"><Section /></div>
-      <div className="mx-auto w-full max-w-[1440px]"><ProductListSlider /></div>
-      <div className="mx-auto w-full max-w-[1440px]"><CoreServices /></div>
-      <div className="mx-auto w-full max-w-[1440px]"><WideCategoriesInteractive /></div>
-      <div className="mx-auto w-full max-w-[1440px]"><BrandsSection /></div>
-      <div className="mx-auto w-full max-w-[1440px]"><Frame55 /></div>
-      <div className="mx-auto w-full max-w-[1440px]"><TestimonialsSlider /></div>
-      <div className="mx-auto w-full max-w-[1440px]"><FaQs /></div>
-      <div className="mx-auto w-full max-w-[1440px]"><Background10 /></div>
-      <div className="mx-auto w-full max-w-[1440px]">
+      <div className="mx-auto w-full max-w-[1440px] shrink-0"><AnnouncementBar /></div>
+      <div className="mx-auto w-full max-w-[1440px] shrink-0"><Navigation /></div>
+      <div className="mx-auto w-full max-w-[1440px] shrink-0"><SubNavigation /></div>
+      <div className="mx-auto w-full max-w-[1440px] shrink-0"><Component /></div>
+      <div className="mx-auto w-full max-w-[1440px] shrink-0"><Component1 /></div>
+      <div className="mx-auto w-full max-w-[1440px] shrink-0"><WideCategories /></div>
+      <div className="mx-auto w-full max-w-[1440px] shrink-0"><Section /></div>
+      <div className="mx-auto w-full max-w-[1440px] shrink-0"><ProductListSlider /></div>
+      <div className="mx-auto w-full max-w-[1440px] shrink-0"><CoreServices /></div>
+      <div className="mx-auto w-full max-w-[1440px] shrink-0"><WideCategoriesInteractive /></div>
+      <div className="mx-auto w-full max-w-[1440px] shrink-0"><BrandsSection /></div>
+      <div className="mx-auto w-full max-w-[1440px] shrink-0"><Frame55 /></div>
+      <div className="mx-auto w-full max-w-[1440px] shrink-0"><TestimonialsSlider /></div>
+      <div className="mx-auto w-full max-w-[1440px] shrink-0"><FaQs /></div>
+      <div className="mx-auto w-full max-w-[1440px] shrink-0"><Background10 /></div>
+      <div className="mx-auto w-full max-w-[1440px] shrink-0">
         <div className="content-stretch flex flex-col gap-[40px] items-center pb-[32px] pt-[64px] px-[48px] relative shrink-0 w-[1440px] z-[1]" data-name="Footer">
           <div aria-hidden="true" className="absolute border-[#e0e0e0] border-solid border-t inset-0 pointer-events-none" />
           <Container205 />

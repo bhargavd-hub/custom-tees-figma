@@ -1,0 +1,24 @@
+/* Override Figma-exported font-family names to use the real Google Fonts.
+   Figma uses 'FontName:Weight' naming; these rules remap them. */
+
+[class*="Urbanist"] {
+  font-family: 'Urbanist', sans-serif;
+}
+
+[class*="Open_Sans"] {
+  font-family: 'Open Sans', sans-serif;
+}
+
+[class*="Poppins"] {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Ensure clean base scroll behaviour */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Prevent horizontal overflow at root level */
+body {
+  overflow-x: hidden;
+}

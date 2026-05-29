@@ -4,7 +4,9 @@ export default function HomePage() {
   return (
     <div style={{ width: "100%", overflowX: "auto", position: "relative" }}>
       <div style={{ minWidth: "1440px" }}>
-        <HomepageFinal />
+        <div style={{ maxWidth: "1440px", margin: "0 auto" }}>
+          <HomepageFinal />
+        </div>
       </div>
     </div>
   );
